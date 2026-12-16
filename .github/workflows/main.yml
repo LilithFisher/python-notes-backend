@@ -26,6 +26,6 @@ jobs:
 
       - name: Run pytest
         run: pytest
-
+        
       - name: Verify Docker Compose config
-        run: docker compose config
+        run: docker compose -f docker-compose.yml config
